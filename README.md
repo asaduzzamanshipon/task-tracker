@@ -7,8 +7,8 @@ Southeast University, Department of Computer Science & Engineering
 ## Live Demo & Repository
 | | Link |
 |---|---|
-| 🌐 Live Website | _https://your-app.onrender.com_ |
-| 📁 GitHub Repo | _https://github.com/your-group/task-tracker_ |
+
+| 📁 GitHub Repo | _https://github.com/asaduzzamanshipon/task-tracker_ |
 
 ---
 
